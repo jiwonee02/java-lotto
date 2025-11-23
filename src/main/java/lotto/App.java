@@ -11,6 +11,7 @@ public class App {
     private final OutputView outputView = new OutputView();
     private final LottoService lottoService = new LottoService();
 
+
     public void run() {
         int amount = lottoService.readPurchaseAmount(inputView);
         List<List<Integer>> issuedLottos = lottoService.issueLottos(amount);
